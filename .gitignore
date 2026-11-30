@@ -1,0 +1,16 @@
+# LTspice generated files
+*.raw
+*.log
+*.net
+*.op.raw
+*.plt
+*.fft
+*.bak
+Draft*.asc
+_backup_before_fix/
+_fixed_versions/
+# ModelSim
+work/
+transcript
+*.wlf
+vsim.wlf
